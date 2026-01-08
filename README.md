@@ -9,7 +9,7 @@ Using the "Mall Customer Segmentation Dataset", I developed a clustering model t
 * **Language:** Python
 * **Libraries:** Pandas, NumPy, Scikit-Learn, Matplotlib
 * **Model:** K-Means Clustering with Elbow Method for optimal 'K' selection.
-* **Deployment Ready:** Clean preprocessing pipelines using `ColumnTransformer` ,`StandardScaler` and `OrdinalScaler` .
+* **Deployment Ready:** Clean preprocessing pipelines using `ColumnTransformer` ,`StandardScaler` .
 
 ## 📈 Key Insights & Strategic Recommendations
 
